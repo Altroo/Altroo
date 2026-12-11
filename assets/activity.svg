@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 240" role="img" aria-labelledby="title desc">
+<title id="title">7,600 GitHub contributions</title>
+<desc id="desc">Monthly contributions in the public GitHub calendar through 11 December 2026. 2025-12: 208, 2026-01: 165, 2026-02: 184, 2026-03: 213, 2026-04: 372, 2026-05: 1139, 2026-06: 1358, 2026-07: 1099, 2026-08: 630, 2026-09: 515, 2026-10: 710, 2026-11: 805, 2026-12: 202. December 2025 and December 2026 are partial months.</desc>
+<rect width="1024" height="240" rx="16" fill="#10253d"/>
+<g font-family="system-ui, sans-serif">
+<text x="30" y="49" font-size="17" font-weight="650" fill="#c8ddee">GitHub contributions</text>
+<text x="28" y="121" font-size="68" font-weight="760" fill="#fff3dc">7,600</text>
+<text x="31" y="158" font-size="15" fill="#d7e7f5">Last-year calendar</text>
+<text x="31" y="181" font-size="14" fill="#b8cedf">11 December 2026</text>
+<path d="M267 31V208" stroke="#3b536b"/>
+<rect x="291" y="157" width="34" height="20" rx="3" fill="#75b3d9"/>
+<text x="308" y="150" font-size="12" text-anchor="middle" fill="#e1eff9">208</text>
+<text x="308" y="198" text-anchor="middle" fill="#c6d9e6" font-size="13">Dec</text>
+<rect x="346" y="161" width="34" height="16" rx="3" fill="#75b3d9"/>
+<text x="363" y="154" font-size="12" text-anchor="middle" fill="#e1eff9">165</text>
+<text x="363" y="198" text-anchor="middle" fill="#c6d9e6" font-size="13">Jan</text>
+<rect x="401" y="160" width="34" height="17" rx="3" fill="#75b3d9"/>
+<text x="418" y="153" font-size="12" text-anchor="middle" fill="#e1eff9">184</text>
+<text x="418" y="198" text-anchor="middle" fill="#c6d9e6" font-size="13">Feb</text>
+<rect x="456" y="157" width="34" height="20" rx="3" fill="#75b3d9"/>
+<text x="473" y="150" font-size="12" text-anchor="middle" fill="#e1eff9">213</text>
+<text x="473" y="198" text-anchor="middle" fill="#c6d9e6" font-size="13">Mar</text>
+<rect x="511" y="142" width="34" height="35" rx="3" fill="#75b3d9"/>
+<text x="528" y="135" font-size="12" text-anchor="middle" fill="#e1eff9">372</text>
+<text x="528" y="198" text-anchor="middle" fill="#c6d9e6" font-size="13">Apr</text>
+<rect x="566" y="70" width="34" height="107" rx="3" fill="#75b3d9"/>
+<text x="583" y="63" font-size="12" text-anchor="middle" fill="#e1eff9">1,139</text>
+<text x="583" y="198" text-anchor="middle" fill="#c6d9e6" font-size="13">May</text>
+<rect x="621" y="49" width="34" height="128" rx="3" fill="#ffbd67"/>
+<text x="638" y="42" font-size="12" text-anchor="middle" fill="#e1eff9">1,358</text>
+<text x="638" y="198" text-anchor="middle" fill="#c6d9e6" font-size="13">Jun</text>
+<rect x="676" y="73" width="34" height="104" rx="3" fill="#75b3d9"/>
+<text x="693" y="66" font-size="12" text-anchor="middle" fill="#e1eff9">1,099</text>
+<text x="693" y="198" text-anchor="middle" fill="#c6d9e6" font-size="13">Jul</text>
+<rect x="731" y="118" width="34" height="59" rx="3" fill="#75b3d9"/>
+<text x="748" y="111" font-size="12" text-anchor="middle" fill="#e1eff9">630</text>
+<text x="748" y="198" text-anchor="middle" fill="#c6d9e6" font-size="13">Aug</text>
+<rect x="786" y="128" width="34" height="49" rx="3" fill="#75b3d9"/>
+<text x="803" y="121" font-size="12" text-anchor="middle" fill="#e1eff9">515</text>
+<text x="803" y="198" text-anchor="middle" fill="#c6d9e6" font-size="13">Sep</text>
+<rect x="841" y="110" width="34" height="67" rx="3" fill="#75b3d9"/>
+<text x="858" y="103" font-size="12" text-anchor="middle" fill="#e1eff9">710</text>
+<text x="858" y="198" text-anchor="middle" fill="#c6d9e6" font-size="13">Oct</text>
+<rect x="896" y="101" width="34" height="76" rx="3" fill="#75b3d9"/>
+<text x="913" y="94" font-size="12" text-anchor="middle" fill="#e1eff9">805</text>
+<text x="913" y="198" text-anchor="middle" fill="#c6d9e6" font-size="13">Nov</text>
+<rect x="951" y="158" width="34" height="19" rx="3" fill="#75b3d9"/>
+<text x="968" y="151" font-size="12" text-anchor="middle" fill="#e1eff9">202</text>
+<text x="968" y="198" text-anchor="middle" fill="#c6d9e6" font-size="13">Dec</text>
+<path d="M287 178H992" stroke="#59718a"/>
+<text x="288" y="225" font-size="12" fill="#b8cedf">December 2025 and December 2026 are partial months.</text>
+</g></svg>
