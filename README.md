@@ -10,7 +10,7 @@
 
 **Hiring.** I’m open to senior full-stack and product engineering roles, including remote work and visa-sponsored relocation. I’d like to hear what your team is building and what you’d want me to own. [Email me about a role](mailto:scorpion.yooy@gmail.com?subject=Engineering%20role) · [Connect on LinkedIn](https://www.linkedin.com/in/youness-el-alami/)
 
-[Live websites](#websites-and-marketplaces) · [Business applications](#six-applications-at-casa-di-lusso) · [Open-source work](#open-source-and-developer-tools)
+[Live websites](#websites-and-marketplaces) · [Business applications](#seven-applications-at-casa-di-lusso) · [Open-source work](#open-source-and-developer-tools)
 
 ## Two projects on my desk
 
@@ -39,18 +39,19 @@ Some client projects and their repositories are private under non-disclosure agr
 | [**Nectar Immobilière** · live](https://nectar.ma/) | A real-estate site for property sales, rentals and developments in Tangier. [Web](https://github.com/Altroo/nectar_frontend) · [API](https://github.com/Altroo/nectar_backend) |
 | [**Vape & More** · live](https://vape-and-more.ma/) | A retail catalog with store information and a handoff from product browsing to an order via WhatsApp. [Web](https://github.com/Altroo/vape_and_more_frontend) · [API](https://github.com/Altroo/vape_and_more_backend) |
 
-## Six applications at Casa di Lusso
+## Seven applications at Casa di Lusso
 
-Since October 2025 I’ve worked on six staff applications. They share a Django and React foundation, but each follows a different part of the business.
+My work at Casa di Lusso spans six web apps and one mobile app. Facturation Web and Facturation Native serve the same billing workflows through a shared Django API.
 
 | Application | What staff can do | Code |
 | --- | --- | --- |
-| **Facturation** | Take a quote through delivery, invoicing and payment. Inventory and logistics sit alongside the documents they affect. | [Web](https://github.com/Altroo/facturation_frontend) · [API](https://github.com/Altroo/facturation_backend) · [Case study](CASE_STUDY_BILLING_WORKFLOWS.md) |
+| **Facturation Web** | Take a quote through delivery, invoicing and payment. Inventory and logistics sit alongside the documents they affect. | [Web](https://github.com/Altroo/facturation_frontend) · [API](https://github.com/Altroo/facturation_backend) |
 | **Reservations** | Plan bookings against available units, spot occupancy gaps on a calendar and compare property costs with income. | [Web](https://github.com/Altroo/reservation_frontend) · [API](https://github.com/Altroo/reservation_backend) |
 | **Contracts** | Draft contracts, manage the associated files and generate PDF or Word documents from the same record. | [Web](https://github.com/Altroo/contracts_frontend) · [API](https://github.com/Altroo/contracts_backend) |
 | **Design Workflow** | Move design tasks across a board and keep briefs, files, team workload and live conversations together. | [Web](https://github.com/Altroo/design_workflow_frontend) · [API](https://github.com/Altroo/design_workflow_backend) |
 | **Store Management** | Record purchases, stock transfers and till sales, then reconcile stock, expenses and store reports. | [Web](https://github.com/Altroo/gestion_magasin_frontend) · [API](https://github.com/Altroo/gestion_magasin_backend) |
 | **Project Management** | Track client and supplier payments, expenses, revenues and budgets against each project. | [Web](https://github.com/Altroo/management_projet_frontend) · [API](https://github.com/Altroo/management_projet_backend) |
+| **Facturation (Android/iOS version)** | Create quotes, view unpaid invoices and record payments on iOS and Android. Built with React Native and Expo. | [Facturation Native](https://github.com/Altroo/facturation_native) · [API](https://github.com/Altroo/facturation_backend) |
 
 ## Open source and developer tools
 
