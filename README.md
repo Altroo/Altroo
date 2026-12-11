@@ -6,20 +6,24 @@
 
 ## Tech stack
 
-![Python](assets/stack/python.svg) ![Django](assets/stack/django.svg) ![TypeScript](assets/stack/typescript.svg) ![React](assets/stack/react.svg) ![Next.js](assets/stack/next-js.svg) ![React Native](assets/stack/react-native.svg) ![Claude Code](assets/stack/claude-code.svg) ![Codex](assets/stack/codex.svg) ![JetBrains](assets/stack/jetbrains.svg)
+![Python](assets/stack/python.svg) ![Django](assets/stack/django.svg) ![Django REST API](assets/stack/django-rest-api.svg) ![PostgreSQL](assets/stack/postgresql.svg)
+
+![JavaScript](assets/stack/javascript.svg) ![TypeScript](assets/stack/typescript.svg) ![HTML5](assets/stack/html5.svg) ![CSS3](assets/stack/css3.svg) ![React](assets/stack/react.svg) ![Next.js](assets/stack/next-js.svg) ![React Native](assets/stack/react-native.svg)
+
+![Claude Code](assets/stack/claude-code.svg) ![Codex](assets/stack/codex.svg) ![JetBrains](assets/stack/jetbrains.svg)
 
 <details>
 <summary>Full stack and development tools</summary>
 
 **Backend and data**
 
-![Django REST API](assets/stack/django-rest-api.svg) ![PostgreSQL](assets/stack/postgresql.svg) ![Redis](assets/stack/redis.svg) ![Celery](assets/stack/celery.svg) ![Django Channels](assets/stack/django-channels.svg)
+![Redis](assets/stack/redis.svg) ![Celery](assets/stack/celery.svg) ![Django Channels](assets/stack/django-channels.svg)
 
 SQL Server, MySQL, Daphne, JWT, SimpleJWT, OAuth, WebSockets and webhooks.
 
 **Frontend and mobile**
 
-![JavaScript](assets/stack/javascript.svg) ![HTML5](assets/stack/html5.svg) ![CSS3](assets/stack/css3.svg) ![Sass](assets/stack/sass.svg) ![Expo](assets/stack/expo.svg) ![MUI](assets/stack/mui.svg) ![Redux Toolkit](assets/stack/redux-toolkit.svg) ![Redux Saga](assets/stack/redux-saga.svg)
+![Sass](assets/stack/sass.svg) ![Expo](assets/stack/expo.svg) ![MUI](assets/stack/mui.svg) ![Redux Toolkit](assets/stack/redux-toolkit.svg) ![Redux Saga](assets/stack/redux-saga.svg)
 
 React Redux, NextAuth, Tailwind CSS, Radix UI, Chart.js, Formik, Zod and Axios.
 
@@ -27,7 +31,7 @@ React Redux, NextAuth, Tailwind CSS, Radix UI, Chart.js, Formik, Zod and Axios.
 
 ![Playwright](assets/stack/playwright.svg) ![pytest](assets/stack/pytest.svg) ![Jest](assets/stack/jest.svg) ![Locust](assets/stack/locust.svg) ![Selenium](assets/stack/selenium.svg)
 
-Testing Library, ts-jest, pytest-django, pytest-cov, pytest-asyncio and pytest-xdist for browser, API and load testing.
+I use Jest and Testing Library for UI tests, pytest for Django APIs, Playwright and Selenium for browser checks, and Locust for load tests. My test suites also use ts-jest, pytest-django, pytest-cov, pytest-asyncio and pytest-xdist.
 
 **Deployment and operations**
 
@@ -61,15 +65,13 @@ I use Claude Code and OpenAI Codex during development, and Kimi and Colibri for 
 | --- | --- |
 | [![MUI Native component illustration](assets/mui-native.svg)](https://github.com/Altroo/mui-native) | [![Facturation Native billing illustration](assets/facturation-native.svg)](https://github.com/Altroo/facturation_native) |
 | **A library for the migration I needed at work.** I created `@altroo/mui-native` so React Native developers could use familiar Material UI components, imports and themes on iOS and Android. It renders native views and covers parts of Material UI and MUI X Community. | **A billing system that can leave the office.** I’m bringing the E.B.H Facturation web workflows to iOS and Android with React Native, Expo and TypeScript. The mobile app shares the Django API, company boundaries and billing rules with the web app. |
-| Independent, public pre-alpha. [Compatibility](https://github.com/Altroo/mui-native/blob/main/docs/compatibility.md) · [Package on npm](https://www.npmjs.com/package/@altroo/mui-native) | In active development. [Mobile source and capabilities](https://github.com/Altroo/facturation_native) · [Billing API](https://github.com/Altroo/facturation_backend) |
+| Independent, public pre-alpha. [Compatibility](https://github.com/Altroo/mui-native/blob/main/docs/compatibility.md) · [Package on npm](https://www.npmjs.com/package/@altroo/mui-native) | In active development. [Mobile](https://github.com/Altroo/facturation_native) · [API](https://github.com/Altroo/facturation_backend) |
 
 ## GitHub activity
 
-[![7,600 contributions in GitHub’s last-year calendar as of 11 December 2026. Monthly totals peaked in June at 1,358.](assets/activity.svg)](https://github.com/Altroo?tab=overview)
+[![7,595 contributions in GitHub’s last-year calendar at 10:50 UTC on 11 December 2026. Monthly totals peaked in June at 1,348.](assets/activity.svg)](https://github.com/Altroo?tab=overview)
 
-**44 public repositories** on my account · **25 pull requests merged into LARP** as of 11 December 2026. [Browse repositories](https://github.com/Altroo?tab=repositories) · [Read the merged PRs](https://github.com/larpcity/larp/pulls?q=is%3Apr+is%3Amerged+author%3AAltroo)
-
-Some client projects and their repositories are private under non-disclosure agreements (NDAs). For a public example of how I work, my [billing case study](CASE_STUDY_BILLING_WORKFLOWS.md) shows how I handle totals, permissions, and tests for quotes, invoices, and payments.
+**44 public repositories** on my account · **26 pull requests merged into LARP** as of 10:50 UTC on 11 December 2026. [Browse repositories](https://github.com/Altroo?tab=repositories) · [Read the merged PRs](https://github.com/larpcity/larp/pulls?q=is%3Apr+is%3Amerged+author%3AAltroo)
 
 ## Websites and marketplaces
 
@@ -78,7 +80,7 @@ Some client projects and their repositories are private under non-disclosure agr
 | [**Kelyora** · live](https://kelyora.com) | **Full Stack Engineer.** I built the catalog and checkout workflows for this supplier-backed shop. The catalog pipeline checks which products can actually be sold, staff manage the listings, and customers can order through the Next.js storefront. Django, PostgreSQL and Celery handle the product and order workflows. |
 | **Qaryb** | A marketplace where sellers publish offers and buyers can chat with shops, manage carts and place orders. I worked on live messaging, subscriptions, seller dashboards, social sign-in and search-friendly listings. [Web](https://github.com/Altroo/marketplace_front_end) · [API](https://github.com/Altroo/marketplace_back_end) |
 | [**El Bouazzati Holding** · live](https://elbouazzatiholding.ma/) | The group’s corporate site introduces its companies, including Casa di Lusso and Nectar Immobilière. Visitors can explore its business areas, submit a job application or contact the relevant team. |
-| **Casa di Lusso** | A furniture and interior-design site for a Tangier business. Visitors can explore its collections and interior-design services. [Web](https://github.com/Altroo/casa_di_lusso_frontend) · [API](https://github.com/Altroo/casa_di_lusso_backend) |
+| **Casa di Lusso** | A website project for a Tangier furniture showroom, with pages for its collections and interior-design services. [Web](https://github.com/Altroo/casa_di_lusso_frontend) · [API](https://github.com/Altroo/casa_di_lusso_backend) |
 | [**Nectar Immobilière** · live](https://nectar.ma/) | A real-estate site for property sales, rentals and developments in Tangier. [Web](https://github.com/Altroo/nectar_frontend) · [API](https://github.com/Altroo/nectar_backend) |
 | [**Vape & More** · live](https://vape-and-more.ma/) | A retail catalog with store information and a handoff from product browsing to an order via WhatsApp. [Web](https://github.com/Altroo/vape_and_more_frontend) · [API](https://github.com/Altroo/vape_and_more_backend) |
 
@@ -102,7 +104,6 @@ My work at Casa di Lusso spans six web apps and one mobile app. Facturation Web 
 - **[KAT-Coder Gateway](https://github.com/Altroo/kat-coder-gateway)** lets an OpenCode client work with a CPU-hosted coding model through Colibri. Model weights and source files stay on the host. I’ve also contributed upstream to [Colibri](https://github.com/justvugg/colibri/pulls?q=is%3Apr+author%3AAltroo), including fixes for CPU inference cancellation and tool calls.
 - **[LARP](https://github.com/larpcity/larp)** is a community compatibility layer I contribute to. My work includes controls, crash diagnostics, regression tests and CI. [My contributions](https://github.com/larpcity/larp/pulls?q=is%3Apr+author%3AAltroo)
 - **[Xero Assets](https://github.com/Altroo/xero_assets)** connects Django to Xero’s fixed-asset API. At ADD Software I integrated 29 Xero Accounting API endpoints, including asset types, settings and records.
-- **WhatsApp Business CRM** is a private development project for MENA businesses, bringing bookings, reminders, customer segments and a shared support inbox into one workspace.
 
 <details>
 <summary><strong>More tools, prototypes and earlier projects</strong></summary>
@@ -120,6 +121,12 @@ My work at Casa di Lusso spans six web apps and one mobile app. Facturation Web 
 | [Django Channels chat](https://github.com/Altroo/chat_django_channels) | An early WebSocket live-chat prototype. |
 
 </details>
+
+## Private projects
+
+Some client projects and their repositories are private under non-disclosure agreements (NDAs). For a public example of how I work, my [billing case study](CASE_STUDY_BILLING_WORKFLOWS.md) shows how I handle totals, permissions, and tests for quotes, invoices, and payments.
+
+**WhatsApp Business CRM** is a private development project for MENA businesses, bringing bookings, reminders, customer segments and a shared support inbox into one workspace.
 
 ## Experience
 
