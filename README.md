@@ -20,12 +20,13 @@
 
 **44 public repositories** on my account · **25 pull requests merged into LARP** as of 11 December 2026. [Browse repositories](https://github.com/Altroo?tab=repositories) · [Read the merged PRs](https://github.com/larpcity/larp/pulls?q=is%3Apr+is%3Amerged+author%3AAltroo)
 
-## Commerce and marketplaces
+## Websites and marketplaces
 
 | Project | What I built |
 | --- | --- |
 | **[Kelyora](https://kelyora.com)** · live | **Full Stack Engineer.** I built the catalog and checkout workflows for this supplier-backed shop. The catalog pipeline checks which products can actually be sold, staff manage the listings, and customers can order through the Next.js storefront. Django, PostgreSQL and Celery handle the product and order workflows. |
 | **Qaryb** | A marketplace where sellers publish offers and buyers can chat with shops, manage carts and place orders. I worked on live messaging, subscriptions, seller dashboards, social sign-in and search-friendly listings. [Web](https://github.com/Altroo/marketplace_front_end) · [API](https://github.com/Altroo/marketplace_back_end) |
+| **[El Bouazzati Holding](https://elbouazzatiholding.ma/)** | The group’s corporate site introduces its companies, including Casa di Lusso and Nectar Immobilière. Visitors can explore its business areas, submit a job application or contact the relevant team. |
 | **Casa di Lusso** | A furniture and interior-design site for a Tangier business. Visitors can explore its collections and interior-design services. [Web](https://github.com/Altroo/casa_di_lusso_frontend) · [API](https://github.com/Altroo/casa_di_lusso_backend) |
 | **Nectar Immobilière** | A real-estate site for property sales, rentals and developments in Tangier. [Web](https://github.com/Altroo/nectar_frontend) · [API](https://github.com/Altroo/nectar_backend) |
 | **Vape & More** | A retail catalog with store information and a handoff from product browsing to an order via WhatsApp. [Web](https://github.com/Altroo/vape_and_more_frontend) · [API](https://github.com/Altroo/vape_and_more_backend) |
