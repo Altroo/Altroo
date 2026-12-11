@@ -94,7 +94,7 @@ My work at Casa di Lusso spans six web apps and one mobile app. Facturation Web 
 | **Design Workflow** | Move design tasks across a board and keep briefs, files, team workload and live conversations together. | [Web](https://github.com/Altroo/design_workflow_frontend) · [API](https://github.com/Altroo/design_workflow_backend) |
 | **Store Management** | Record purchases, stock transfers and till sales, then reconcile stock, expenses and store reports. | [Web](https://github.com/Altroo/gestion_magasin_frontend) · [API](https://github.com/Altroo/gestion_magasin_backend) |
 | **Project Management** | Track client and supplier payments, expenses, revenues and budgets against each project. | [Web](https://github.com/Altroo/management_projet_frontend) · [API](https://github.com/Altroo/management_projet_backend) |
-| **Facturation (Android/iOS version)** | Create quotes, view unpaid invoices and record payments on iOS and Android. Built with React Native and Expo. | [Facturation Native](https://github.com/Altroo/facturation_native) · [API](https://github.com/Altroo/facturation_backend) |
+| **Facturation (Android/iOS version)** | Create quotes, view unpaid invoices and record payments on iOS and Android. Built with React Native and Expo. | [Mobile](https://github.com/Altroo/facturation_native) · [API](https://github.com/Altroo/facturation_backend) |
 
 ## Open source and developer tools
 
