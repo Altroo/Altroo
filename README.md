@@ -126,8 +126,6 @@ My work at Casa di Lusso spans six web apps and one mobile app. Facturation Web 
 
 Some client projects and their repositories are private under non-disclosure agreements (NDAs). For a public example of how I work, my [billing case study](CASE_STUDY_BILLING_WORKFLOWS.md) shows how I handle totals, permissions, and tests for quotes, invoices, and payments.
 
-**WhatsApp Business CRM** is a private development project for MENA businesses, bringing bookings, reminders, customer segments and a shared support inbox into one workspace.
-
 ## Experience
 
 | When | Team | Work |
