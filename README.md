@@ -24,7 +24,7 @@
 
 | Project | What I built |
 | --- | --- |
-| **[Kelyora](https://kelyora.com)** · live | A supplier-backed shop. The catalog pipeline checks which products can actually be sold, staff manage the listings, and customers can order through the Next.js storefront. Django, PostgreSQL and Celery handle the product and order workflows. |
+| **[Kelyora](https://kelyora.com)** · live | **Full Stack Engineer.** I built the catalog and checkout workflows for this supplier-backed shop. The catalog pipeline checks which products can actually be sold, staff manage the listings, and customers can order through the Next.js storefront. Django, PostgreSQL and Celery handle the product and order workflows. |
 | **Qaryb** | A marketplace where sellers publish offers and buyers can chat with shops, manage carts and place orders. I worked on live messaging, subscriptions, seller dashboards, social sign-in and search-friendly listings. [Web](https://github.com/Altroo/marketplace_front_end) · [API](https://github.com/Altroo/marketplace_back_end) |
 | **Casa di Lusso** | A furniture and interior-design site for a Tangier business. Visitors can explore its collections and interior-design services. [Web](https://github.com/Altroo/casa_di_lusso_frontend) · [API](https://github.com/Altroo/casa_di_lusso_backend) |
 | **Nectar Immobilière** | A real-estate site for property sales, rentals and developments in Tangier. [Web](https://github.com/Altroo/nectar_frontend) · [API](https://github.com/Altroo/nectar_backend) |
