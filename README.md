@@ -4,9 +4,52 @@
 
 **Full-stack engineer in Tangier, Morocco.** I started in 2017 building Django APIs that helped mobile users find places and routes. These days I work on the whole path from a tap to a result. That might mean checking that an order can ship, keeping an invoice balanced, or making a component feel right on a phone.
 
+## Tech stack
+
+![Python](assets/stack/python.svg) ![Django](assets/stack/django.svg) ![TypeScript](assets/stack/typescript.svg) ![React](assets/stack/react.svg) ![Next.js](assets/stack/next-js.svg) ![React Native](assets/stack/react-native.svg) ![Claude Code](assets/stack/claude-code.svg) ![Codex](assets/stack/codex.svg) ![JetBrains](assets/stack/jetbrains.svg)
+
+<details>
+<summary>Full stack and development tools</summary>
+
+**Backend and data**
+
+![Django REST API](assets/stack/django-rest-api.svg) ![PostgreSQL](assets/stack/postgresql.svg) ![Redis](assets/stack/redis.svg) ![Celery](assets/stack/celery.svg) ![Django Channels](assets/stack/django-channels.svg)
+
+SQL Server, MySQL, Daphne, JWT, SimpleJWT, OAuth, WebSockets and webhooks.
+
+**Frontend and mobile**
+
+![JavaScript](assets/stack/javascript.svg) ![HTML5](assets/stack/html5.svg) ![CSS3](assets/stack/css3.svg) ![Sass](assets/stack/sass.svg) ![Expo](assets/stack/expo.svg) ![MUI](assets/stack/mui.svg) ![Redux Toolkit](assets/stack/redux-toolkit.svg) ![Redux Saga](assets/stack/redux-saga.svg)
+
+React Redux, NextAuth, Tailwind CSS, Radix UI, Chart.js, Formik, Zod and Axios.
+
+**Testing and automation**
+
+![Playwright](assets/stack/playwright.svg) ![pytest](assets/stack/pytest.svg) ![Jest](assets/stack/jest.svg) ![Locust](assets/stack/locust.svg) ![Selenium](assets/stack/selenium.svg)
+
+Testing Library, ts-jest, pytest-django, pytest-cov, pytest-asyncio and pytest-xdist for browser, API and load testing.
+
+**Deployment and operations**
+
+![Docker](assets/stack/docker.svg) ![Linux](assets/stack/linux.svg) ![Nginx](assets/stack/nginx.svg) ![Sentry](assets/stack/sentry.svg) ![Bash](assets/stack/bash.svg) ![Batchfile](assets/stack/batchfile.svg)
+
+Docker Compose, Gunicorn, Git deployment hooks, logging and post-deployment checks.
+
+**Editors, source control and collaboration**
+
+![PyCharm](assets/stack/pycharm.svg) ![WebStorm](assets/stack/webstorm.svg) ![VS Code](assets/stack/vs-code.svg) ![Git](assets/stack/git.svg) ![GitHub](assets/stack/github.svg) ![Bitbucket](assets/stack/bitbucket.svg) ![Bun](assets/stack/bun.svg) ![Postman](assets/stack/postman.svg) ![Figma](assets/stack/figma.svg) ![Trello](assets/stack/trello.svg)
+
+I use the JetBrains IDEs PyCharm and WebStorm, and work with npm and Yarn alongside Bun.
+
+**AI, documents and integrations**
+
+I use Claude Code and OpenAI Codex during development, and Kimi and Colibri for model work. My document and data tools include ReportLab, WeasyPrint, python-docx, openpyxl, pandas, NumPy, Pillow, OpenCV and BeautifulSoup. I’ve integrated Xero, Stripe, Google APIs and email services.
+
+</details>
+
 ## Work with me
 
-**Freelance projects.** I help teams ship Django and React products, from connecting a supplier’s catalog to a storefront to bringing a billing workflow to mobile. If you have a project in mind, tell me who will use it, what they need to do, and your target timeline. [Email me about a project](mailto:scorpion.yooy@gmail.com?subject=Freelance%20project)
+**Freelance projects.** I take projects from the first requirements through deployment and production support. I work with your team to define what users need, design the architecture, build web and mobile apps, and connect the services behind them. I automate tests, deploy to Linux with Docker, and monitor and fix issues after launch. Tell me what you want to build or improve and when you need it. [Email me about a project](mailto:scorpion.yooy@gmail.com?subject=Freelance%20project)
 
 **Hiring.** I’m open to senior full-stack and product engineering roles, including remote work and visa-sponsored relocation. I’d like to hear what your team is building and what you’d want me to own. [Email me about a role](mailto:scorpion.yooy@gmail.com?subject=Engineering%20role) · [Connect on LinkedIn](https://www.linkedin.com/in/youness-el-alami/)
 
