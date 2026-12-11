@@ -4,7 +4,13 @@
 
 **Full-stack engineer in Tangier, Morocco.** I started in 2017 building Django APIs that helped mobile users find places and routes. These days I work on the whole path from a tap to a result. That might mean checking that an order can ship, keeping an invoice balanced, or making a component feel right on a phone.
 
-[Email me](mailto:scorpion.yooy@gmail.com) · [LinkedIn](https://www.linkedin.com/in/youness-el-alami/) · [Open-source work](#open-source-and-developer-tools) · [Business applications](#six-applications-at-casa-di-lusso)
+## Work with me
+
+**Freelance projects.** I help teams ship Django and React products, from connecting a supplier’s catalog to a storefront to bringing a billing workflow to mobile. If you have a project in mind, tell me who will use it, what they need to do, and your target timeline. [Email me about a project](mailto:scorpion.yooy@gmail.com?subject=Freelance%20project)
+
+**Hiring.** I’m open to senior full-stack and product engineering roles, including remote work and visa-sponsored relocation. I’d like to hear what your team is building and what you’d want me to own. [Email me about a role](mailto:scorpion.yooy@gmail.com?subject=Engineering%20role) · [Connect on LinkedIn](https://www.linkedin.com/in/youness-el-alami/)
+
+[Live websites](#websites-and-marketplaces) · [Business applications](#six-applications-at-casa-di-lusso) · [Open-source work](#open-source-and-developer-tools)
 
 ## Two projects on my desk
 
@@ -20,6 +26,8 @@
 
 **44 public repositories** on my account · **25 pull requests merged into LARP** as of 11 December 2026. [Browse repositories](https://github.com/Altroo?tab=repositories) · [Read the merged PRs](https://github.com/larpcity/larp/pulls?q=is%3Apr+is%3Amerged+author%3AAltroo)
 
+Some client projects and their repositories are private under non-disclosure agreements (NDAs). For a public example of how I work, my [billing case study](CASE_STUDY_BILLING_WORKFLOWS.md) shows how I handle totals, permissions, and tests for quotes, invoices, and payments.
+
 ## Websites and marketplaces
 
 | Project | What I built |
@@ -28,8 +36,8 @@
 | **Qaryb** | A marketplace where sellers publish offers and buyers can chat with shops, manage carts and place orders. I worked on live messaging, subscriptions, seller dashboards, social sign-in and search-friendly listings. [Web](https://github.com/Altroo/marketplace_front_end) · [API](https://github.com/Altroo/marketplace_back_end) |
 | **[El Bouazzati Holding](https://elbouazzatiholding.ma/)** | The group’s corporate site introduces its companies, including Casa di Lusso and Nectar Immobilière. Visitors can explore its business areas, submit a job application or contact the relevant team. |
 | **Casa di Lusso** | A furniture and interior-design site for a Tangier business. Visitors can explore its collections and interior-design services. [Web](https://github.com/Altroo/casa_di_lusso_frontend) · [API](https://github.com/Altroo/casa_di_lusso_backend) |
-| **Nectar Immobilière** | A real-estate site for property sales, rentals and developments in Tangier. [Web](https://github.com/Altroo/nectar_frontend) · [API](https://github.com/Altroo/nectar_backend) |
-| **Vape & More** | A retail catalog with store information and a handoff from product browsing to an order via WhatsApp. [Web](https://github.com/Altroo/vape_and_more_frontend) · [API](https://github.com/Altroo/vape_and_more_backend) |
+| [**Nectar Immobilière** · live](https://nectar.ma/) | A real-estate site for property sales, rentals and developments in Tangier. [Web](https://github.com/Altroo/nectar_frontend) · [API](https://github.com/Altroo/nectar_backend) |
+| [**Vape & More** · live](https://vape-and-more.ma/) | A retail catalog with store information and a handoff from product browsing to an order via WhatsApp. [Web](https://github.com/Altroo/vape_and_more_frontend) · [API](https://github.com/Altroo/vape_and_more_backend) |
 
 ## Six applications at Casa di Lusso
 
@@ -79,4 +87,4 @@ Since October 2025 I’ve worked on six staff applications. They share a Django 
 | Feb 2022–Mar 2023 | **Qaryb**, Rabat | Full Stack Developer. Marketplace, shop administration, live chat, subscriptions and search integrations. |
 | May 2017–Feb 2022 | **Namyr Communication**, Rabat | Backend Developer. Mobile APIs for maps, geocoding, routing and push notifications, plus Linux deployments. |
 
-I work in **Arabic, English and French**. I’m open to senior engineering roles, remote contracts and visa-sponsored relocation. [scorpion.yooy@gmail.com](mailto:scorpion.yooy@gmail.com)
+I work in **Arabic, English and French**. [Work with me](#work-with-me) · [scorpion.yooy@gmail.com](mailto:scorpion.yooy@gmail.com)
