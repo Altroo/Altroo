@@ -1,5 +1,3 @@
-![Illustration of a desk overlooking the Moroccan coast](assets/morocco.webp)
-
 # Altroo
 
 **Full-stack engineer in Morocco.** I started in 2017 building Django APIs that helped mobile users find places and routes. These days I work on the whole path from a tap to a result. That might mean checking that an order can ship, keeping an invoice balanced, or making a component feel right on a phone.
